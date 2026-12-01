@@ -3,7 +3,7 @@ CUDA_VISIBLE_DEVICES=0,1 vllm serve \
 /host/ssddata/disk1/code/vllm_qwen/qwen-vl/models/Qwen3.5-9B \
 --served-model-name danger-vlm \
 --host 0.0.0.0 \
---port 12358 \
+--port 12359 \
 --api-key "$API_KEY" \
 --dtype bfloat16 \
 --tensor-parallel-size 2 \
